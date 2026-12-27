@@ -9,7 +9,7 @@ El dron despega desde un barco, busca personas en el mar con la cámara inferior
 |:---:|:---:|:---:|:---:|:---:|
 | **6 de 6** | **14 de 14** | **382,9 m** | **20 min 09 s** | **LANDED** |
 
-![Resumen final de Unibotics con seis registros, mapa del barrido y dron sobre el barco](images/20_mission_complete.webp)
+![Resumen final de Unibotics con seis registros, mapa del barrido y dron sobre el barco](SJK001_IreneMartinez/RescuePeople/images/20_mission_complete.png)
 
 *Figura 20. A la izquierda se muestran las posiciones estimadas y las observaciones acumuladas. A la derecha queda visible el recorrido de búsqueda.*
 
