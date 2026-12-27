@@ -1,11 +1,4 @@
-# Rescue People
-
-**Autora:** Irene Martínez Sancho  
-**Asignatura:** SJK001 – Cyber-physical and Robotic Intelligent Systems  
-**Máster Universitario en Sistemas Inteligentes**  
-**Universitat Jaume I**
-
----
+# Rescue People - Irene Martínez Sancho
 
 ## 1. Introducción y objetivos
 
